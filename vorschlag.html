@@ -164,7 +164,7 @@ table.rec{max-width:640px;font-size:16px}
 .hof small{display:block;font-size:14px;font-weight:700;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hof b{display:block;font:600 22px Fredoka;white-space:nowrap}
 .hof i{font-style:normal;font-size:14px;opacity:.85}
-.today{display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;font-weight:800;}
+.today{font-size:14px;font-weight:600;color:var(--mute)}
 @media(max-width:700px){.today{border-right:0;padding-right:0}}
 .today .tile{background:var(--g);color:#fff}
 .today .tile{font-size:15px}
@@ -433,8 +433,8 @@ function header(){
   const done=y=>all.some(e=>e.d===y+'-12-31');
   hof();
   {const L=all.filter(e=>e.y===cy);if(L.length){$('ystand').hidden=false;const h='<span class="yl">Stand '+cy+'</span><span>🦊 <b style="color:var(--f)">'+cur.f+'</b></span><span>:</span><span><b style="color:var(--h)">'+cur.h+'</b> 🦔</span><span class="tie">⚖ '+cur.t+'</span>';if($('ystand').innerHTML!==h)$('ystand').innerHTML=h}}
-    if(last){$('today').hidden=false;const h='<span>Zuletzt '+dDE(last.d)+'</span><span class="w">'+tiles(last.w)+'</span><span style="font:600 19px Fredoka">'+deco('f',1)+'&ensp;'+g7(last.f)+' · '+g7(last.h)+'&ensp;'+deco('h')+'</span>';
-      if(h!==todayHtml){todayHtml=h;$('today').innerHTML=h}}
+    if(last){$('today').hidden=false;const h='Aktualisiert bis '+dDE(last.d);
+      if(h!==todayHtml){todayHtml=h;$('today').textContent=h}}
   if(scope===null||(scope!=='all'&&!yrs.includes(scope)))scope=cy;
   $('scope').innerHTML=[...yrs,'all'].map(y=>'<button class="chip" data-s="'+y+'" aria-pressed="'+(scope===y)+'">'+(y==='all'?'Alle':y)+'</button>').join('');
 }
