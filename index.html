@@ -180,14 +180,16 @@ table.rec{max-width:640px;font-size:16px}
 footer{padding:26px 0 50px;color:var(--mute);font-size:14px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+body.ld .hrow,body.ld .hofd,body.ld nav,body.ld main,body.ld footer{visibility:hidden}
+#ldmsg{display:none}body.ld #ldmsg{display:block;margin-top:22px;font:600 20px Fredoka,sans-serif;color:var(--mute)}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body>
+<body class="ld">
 <header>
  <div class="wrap" style="position:relative">
   <a href="#eintragen" class="hpen" id="hpen" hidden aria-label="Eintragen">✏️</a>
   <div class="brand"><span class="tile pend">W</span><span class="tile pend">O</span><span class="tile y pend">R</span><span class="tile pend">D</span><span class="tile pend">L</span><span class="tile pend">E</span><h1 class="lede">World Championship</h1></div>
-  <div class="hrow"><div class="ystand" id="ystand" hidden></div><div class="today" id="today" hidden></div></div>
+  <div id="ldmsg">Lädt aktuellen Stand …</div><div class="hrow"><div class="ystand" id="ystand" hidden></div><div class="today" id="today" hidden></div></div>
   <details class="hofd" id="hofd"><summary class="hofh">🏆 Hall of Fame</summary><div class="hof" id="hof"></div></details>
  </div>
 </header>
@@ -770,7 +772,8 @@ async function loadSheet(){
     $('stat').textContent='Aktuell · '+all.length+' Tage · zuletzt '+(lst?dDE(lst.d):'–')+(opens.length?' · '+opens.length+' offen':'')+'. ✗ zählt im Schnitt als 7.';
   }catch(e){$('stat').textContent='Tabelle gerade nicht erreichbar. Angezeigt: Stand bis '+dDE(BASE[BASE.length-1][0])+'.'}
 }
-loadSheet();
+const ldEnd=()=>document.body.classList.remove('ld');setTimeout(ldEnd,8000);
+loadSheet().finally(ldEnd);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadSheet()});
 }
 </script>
