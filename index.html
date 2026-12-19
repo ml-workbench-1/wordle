@@ -286,7 +286,7 @@ body.ld .hrow,body.ld .hofd,body.ld nav,body.ld main,body.ld footer{visibility:h
 <section id="alltime"><div class="wrap">
  <h2>All-Time</h2>
  <p class="sub">Alle Jahre im Vergleich. Für 2022 und 2023 gibt es nur die Titel.</p>
- <div class="scroll"><table class="stack" id="years"></table></div>
+ <div class="scroll"><table class="mon" id="years"></table></div>
  <div class="kpis" id="atk"></div>
 </div></section>
 
@@ -651,11 +651,12 @@ function buchstaben(){
 /* ---------- All-Time ---------- */
 function alltime(){
   const ys=years(),done=y=>all.some(e=>e.d===y+'-12-31');
+  const mob=(y,w,s,run)=>'<td class="mob"><div class="row" style="margin:0"><b>'+y+'</b><span style="font-size:20px">'+w+(run?' <span class="note">läuft</span>':'')+'</span></div>'+(s?'<div>🦊 '+s.f+' · ⚖ '+s.t+' · 🦔 '+s.h+'</div><div class="note">Ø '+fx(s.af)+' / '+fx(s.ah)+' · ✗ '+s.xf+' / '+s.xh+'</div>':'<div class="note">Nur der Titel ist bekannt</div>')+'</td>';
   let o='<thead><tr><th>Jahr</th><th>Titel</th><th class="n">🦊 Pkt</th><th class="n">⚖</th><th class="n">🦔 Pkt</th><th class="n">Ø 🦊</th><th class="n">Ø 🦔</th><th class="n">✗ 🦊</th><th class="n">✗ 🦔</th></tr></thead><tbody>';
-  for(const y of [2022,2023])o+='<tr><td><b>'+y+'</b></td><td style="font-size:20px">'+E[OLD[y]]+'</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>';
-  for(const y of ys){const s=stats(all.filter(e=>e.y===y)),w=s.h>s.f?'🦔':s.f>s.h?'🦊':'🤝';o+='<tr><td><b>'+y+'</b></td><td style="font-size:20px">'+w+(done(y)?'':' <span class="note">läuft</span>')+'</td><td class="n">'+s.f+'</td><td class="n">'+s.t+'</td><td class="n">'+s.h+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+s.xf+'</td><td class="n">'+s.xh+'</td></tr>'}
+  for(const y of [2022,2023])o+='<tr><td><b>'+y+'</b></td><td style="font-size:20px">'+E[OLD[y]]+'</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td>'+mob(y,E[OLD[y]],null)+'</tr>';
+  for(const y of ys){const s=stats(all.filter(e=>e.y===y)),w=s.h>s.f?'🦔':s.f>s.h?'🦊':'🤝';o+='<tr><td><b>'+y+'</b></td><td style="font-size:20px">'+w+(done(y)?'':' <span class="note">läuft</span>')+'</td><td class="n">'+s.f+'</td><td class="n">'+s.t+'</td><td class="n">'+s.h+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+s.xf+'</td><td class="n">'+s.xh+'</td>'+mob(y,w,s,!done(y))+'</tr>'}
   const s=stats(all);
-  o+='<tr style="font-weight:800"><td>Gesamt</td><td></td><td class="n">'+s.f+'</td><td class="n">'+s.t+'</td><td class="n">'+s.h+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+s.xf+'</td><td class="n">'+s.xh+'</td></tr></tbody>';
+  o+='<tr style="font-weight:800"><td>Gesamt</td><td></td><td class="n">'+s.f+'</td><td class="n">'+s.t+'</td><td class="n">'+s.h+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+s.xf+'</td><td class="n">'+s.xh+'</td>'+mob('Gesamt','',s).replace('<td class="mob">','<td class="mob" style="border-top:2px solid var(--ink)">')+'</tr></tbody>';
   $('years').innerHTML=o;
   const r=streaks(all);
   const K=[['Tagespunkte gesamt',s.h,s.f],['Längste Siegesserie',r.h.win.best,r.f.win.best],['Längste Serie ohne ✗',r.h.nox.best,r.f.nox.best],['Volltreffer gesamt',s.dh[1],s.df[1]]];
