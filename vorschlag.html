@@ -200,7 +200,7 @@ footer{padding:26px 0 50px;color:var(--mute);font-size:14px}
   <div class="card">
    <div class="lines" id="lines"></div>
    <p class="note">⭐ Jahrestitel · 🥇 Volltreffer im ersten Versuch · ⚖ Unentschieden (auch beide ✗). Sterne und Medaillen zählen über alle Jahre.</p>
-   <div class="row" style="margin-top:14px"><span>🦔 Igel</span><span>Fuchs 🦊</span></div>
+   <div class="row" style="margin-top:14px"><span>🦊 Fuchs</span><span>Igel 🦔</span></div>
    <div class="bar" id="pbar"></div>
    <h3 style="margin-top:22px">Tage in Führung</h3>
    <div class="bar" id="lbar"></div>
@@ -222,15 +222,15 @@ footer{padding:26px 0 50px;color:var(--mute);font-size:14px}
  <p class="sub">Wie oft wer wie viele Versuche gebraucht hat, und welche Paarungen am häufigsten vorkommen. ✗ heißt nicht gelöst und zählt im Schnitt als 7.</p>
  <div class="grid">
   <div class="card"><h3>Verteilung</h3><div class="fly" id="fly"></div></div>
-  <div class="card"><h3>Duell-Matrix</h3><p class="note" style="margin-top:-6px">Zeilen 🦔, Spalten 🦊. Rot oben rechts heißt Igel-Punkt, Orange unten links Fuchs-Punkt.</p><div class="mx" id="mx"></div></div>
-  <div class="card"><h3>Wochentage</h3><div class="legend"><span><i class="sw" style="background:var(--h)"></i>🦔 Ø</span><span><i class="sw" style="background:var(--f)"></i>🦊 Ø</span><span>Strich: Gesamt-Ø</span></div><div class="dots" id="wd"></div></div>
+  <div class="card"><h3>Duell-Matrix</h3><p class="note" style="margin-top:-6px">Zeilen 🦊, Spalten 🦔. Orange oben rechts heißt Fuchs-Punkt, Rot unten links Igel-Punkt.</p><div class="mx" id="mx"></div></div>
+  <div class="card"><h3>Wochentage</h3><div class="legend"><span><i class="sw" style="background:var(--f)"></i>🦊 Ø</span><span><i class="sw" style="background:var(--h)"></i>🦔 Ø</span><span>Strich: Gesamt-Ø</span></div><div class="dots" id="wd"></div></div>
  </div>
 </div></section>
 
 <section id="kalender"><div class="wrap">
  <h2>Kalender</h2>
  <p class="sub">Jeder Tag ein Kästchen, gefärbt nach Tagessieger. Antippen oder darüberfahren zeigt Wort und Versuche.</p>
- <div class="legend"><span><i class="sw" style="background:var(--h)"></i>Punkt 🦔</span><span><i class="sw" style="background:var(--f)"></i>Punkt 🦊</span><span><i class="sw" style="background:var(--tie)"></i>Unentschieden (auch beide ✗)</span></div>
+ <div class="legend"><span><i class="sw" style="background:var(--f)"></i>Punkt 🦊</span><span><i class="sw" style="background:var(--h)"></i>Punkt 🦔</span><span><i class="sw" style="background:var(--tie)"></i>Unentschieden (auch beide ✗)</span></div>
  <div id="calInfo">Tippe auf einen Tag für Wort und Versuche.</div>
  <div id="cal"></div>
 </div></section>
@@ -264,7 +264,7 @@ footer{padding:26px 0 50px;color:var(--mute);font-size:14px}
   <div class="card"><h3>Beide ✗</h3><div class="words" id="fail2"></div></div>
   <div class="card"><h3>Größte Abstände</h3><div class="words" id="gap"></div></div>
   <div class="card"><h3>Wiederholte Wörter</h3><div id="rep"></div></div>
-  <div class="card"><h3>Was ein Wort schwer macht</h3><div class="legend"><span><i class="sw" style="background:var(--h)"></i>🦔 Ø</span><span><i class="sw" style="background:var(--f)"></i>🦊 Ø</span></div><div id="feat"></div></div>
+  <div class="card"><h3>Was ein Wort schwer macht</h3><div class="legend"><span><i class="sw" style="background:var(--f)"></i>🦊 Ø</span><span><i class="sw" style="background:var(--h)"></i>🦔 Ø</span></div><div id="feat"></div></div>
  </div>
 </div></section>
 
@@ -275,7 +275,7 @@ footer{padding:26px 0 50px;color:var(--mute);font-size:14px}
   <div class="card"><h3>Häufigkeit</h3><div class="letters" id="lfreq"></div><p class="note">Zahl: wie oft der Buchstabe in Lösungswörtern vorkam.</p></div>
   <div class="card"><h3>Buchstabe nach Position</h3><div class="hm" id="lpos"></div></div>
   <div class="card"><h3>Anfangsbuchstaben</h3><div class="hbars" id="lstart"></div></div>
-  <div class="card" style="grid-column:1/-1"><h3>Angstbuchstaben</h3><p class="note" style="margin-top:-6px">Durchschnittliche Versuche bei Wörtern, die den Buchstaben enthalten (mindestens 10 Wörter). Sortiert von schwer nach leicht, Strich: Gesamt-Ø.</p><div class="legend"><span><i class="sw" style="background:var(--h)"></i>🦔</span><span><i class="sw" style="background:var(--f)"></i>🦊</span></div><div class="dots" id="ldiff"></div></div>
+  <div class="card" style="grid-column:1/-1"><h3>Angstbuchstaben</h3><p class="note" style="margin-top:-6px">Durchschnittliche Versuche bei Wörtern, die den Buchstaben enthalten (mindestens 10 Wörter). Sortiert von schwer nach leicht, Strich: Gesamt-Ø.</p><div class="legend"><span><i class="sw" style="background:var(--f)"></i>🦊</span><span><i class="sw" style="background:var(--h)"></i>🦔</span></div><div class="dots" id="ldiff"></div></div>
  </div>
 </div></section>
 
@@ -353,7 +353,7 @@ function stats(L){
   for(const e of L){
     if(e.win==='h')s.h++;else if(e.win==='f')s.f++;else s.t++;
     s.sh+=e.h;s.sf+=e.f;if(e.h>=7)s.xh++;if(e.f>=7)s.xf++;s.dh[e.h]++;s.df[e.f]++;
-    s.ph.push(s.h);s.pf.push(s.f);s.diff.push(s.h-s.f);
+    s.ph.push(s.h);s.pf.push(s.f);s.diff.push(s.f-s.h);
     s.lead[s.h>s.f?'h':s.f>s.h?'f':'t']++;
   }
   s.ah=s.sh/s.n;s.af=s.sf/s.n;return s;
@@ -373,7 +373,7 @@ function streaks(L){
   return r;
 }
 const tiles=w=>'<span class="tiles">'+[...w].map(c=>'<span class="tile">'+esc(c)+'</span>').join('')+'</span>';
-const res=e=>'<span class="pill '+(e.win==='h'?'hb':e.win==='f'?'fb':'tb')+'">🦔 '+g7(e.h)+' · '+g7(e.f)+' 🦊</span>';
+const res=e=>'<span class="pill '+(e.win==='h'?'hb':e.win==='f'?'fb':'tb')+'">🦊 '+g7(e.f)+' · '+g7(e.h)+' 🦔</span>';
 const wordRow=(e,extra='')=>'<div class="w">'+tiles(e.w)+res(e)+'<span class="meta">'+dDE(e.d)+extra+'</span></div>';
 const tip=(t)=>' data-tip="'+esc(t)+'"';
 
@@ -407,11 +407,11 @@ function deco(p,rev){const tt=titleCount(),n=all.filter(e=>e[p]===1).length,s='�
 /* ---------- hall of fame ---------- */
 function hof(){
   const ys=years(),done=y=>all.some(e=>e.d===y+'-12-31'),fin=ys.filter(done);
-  const who=(a,b)=>a===b?'🦔🦊':a>b?'🦔':'🦊';
+  const who=(a,b)=>a===b?'🦊🦔':a>b?'🦔':'🦊';
   const tt=titleCount(),ac=p=>all.filter(e=>e[p]===1).length,r=streaks(all);
   const items=[];
   items.push(['⭐ Meiste Titel',who(tt.h,tt.f)+' '+Math.max(tt.h,tt.f),'🦊 '+tt.f+' · 🦔 '+tt.h]);
-  items.push(['🥇 Meiste Einsen',who(ac('h'),ac('f'))+' '+Math.max(ac('h'),ac('f')),'🦔 '+ac('h')+' · 🦊 '+ac('f')]);
+  items.push(['🥇 Meiste Einsen',who(ac('h'),ac('f'))+' '+Math.max(ac('h'),ac('f')),'🦊 '+ac('f')+' · 🦔 '+ac('h')]);
   let best=null;for(const y of fin){const s=stats(all.filter(e=>e.y===y));for(const p of['h','f']){const v=p==='h'?s.ah:s.af;if(!best||v<best.v)best={p,v,y}}}
   if(best)items.push(['Bester Jahresschnitt',E[best.p]+' '+fx(best.v),'Ø Versuche '+best.y]);
   const gm=new Map();for(const e of all){const k=e.y+'-'+e.m;if(!gm.has(k))gm.set(k,[]);gm.get(k).push(e)}
@@ -420,7 +420,7 @@ function hof(){
   const sp=x=>x.bs?(x.bs===x.be?dDE(x.bs):dDE(x.bs)+' bis '+dDE(x.be)):'';
   for(const [k,l] of [['win','Siegesserie'],['unb','Ungeschlagen-Serie'],['nox','Serie ohne ✗']]){
     const a=r.h[k],b=r.f[k],w=a.best===b.best?null:a.best>b.best?'h':'f';
-    items.push([l,(w?E[w]:'🦔🦊')+' '+Math.max(a.best,b.best)+' Tage',w?sp(r[w][k]):'🦔 '+sp(a)+'<br>🦊 '+sp(b)]);
+    items.push([l,(w?E[w]:'🦊🦔')+' '+Math.max(a.best,b.best)+' Tage',w?sp(r[w][k]):'🦊 '+sp(b)+'<br>🦔 '+sp(a)]);
   }
   let my=null;for(const y of fin){const s=stats(all.filter(e=>e.y===y));for(const p of['h','f']){const v=s[p];if(!my||v>my.v)my={p,v,y}}}
   if(my)items.push(['Meiste Jahrespunkte',E[my.p]+' '+my.v,String(my.y)]);
@@ -432,8 +432,8 @@ function header(){
   const cur=stats(all.filter(e=>e.y===cy));
   const done=y=>all.some(e=>e.d===y+'-12-31');
   hof();
-  {const L=all.filter(e=>e.y===cy);if(L.length){$('ystand').hidden=false;const h='<span class="yl">Stand '+cy+'</span><span>🦔 <b style="color:var(--h)">'+cur.h+'</b></span><span>:</span><span><b style="color:var(--f)">'+cur.f+'</b> 🦊</span><span class="tie">⚖ '+cur.t+'</span>';if($('ystand').innerHTML!==h)$('ystand').innerHTML=h}}
-    if(last){$('today').hidden=false;const h='<span>Zuletzt '+dDE(last.d)+'</span><span class="w">'+tiles(last.w)+'</span><span style="font:600 19px Fredoka">'+deco('h')+'&ensp;'+g7(last.h)+' · '+g7(last.f)+'&ensp;'+deco('f',1)+'</span>';
+  {const L=all.filter(e=>e.y===cy);if(L.length){$('ystand').hidden=false;const h='<span class="yl">Stand '+cy+'</span><span>🦊 <b style="color:var(--f)">'+cur.f+'</b></span><span>:</span><span><b style="color:var(--h)">'+cur.h+'</b> 🦔</span><span class="tie">⚖ '+cur.t+'</span>';if($('ystand').innerHTML!==h)$('ystand').innerHTML=h}}
+    if(last){$('today').hidden=false;const h='<span>Zuletzt '+dDE(last.d)+'</span><span class="w">'+tiles(last.w)+'</span><span style="font:600 19px Fredoka">'+deco('f',1)+'&ensp;'+g7(last.f)+' · '+g7(last.h)+'&ensp;'+deco('h')+'</span>';
       if(h!==todayHtml){todayHtml=h;$('today').innerHTML=h}}
   if(scope===null||(scope!=='all'&&!yrs.includes(scope)))scope=cy;
   $('scope').innerHTML=[...yrs,'all'].map(y=>'<button class="chip" data-s="'+y+'" aria-pressed="'+(scope===y)+'">'+(y==='all'?'Alle':y)+'</button>').join('');
@@ -446,9 +446,9 @@ function stand(){
   $('standSub').textContent=L.length?(s.n.toLocaleString('de-DE')+' Tage vom '+dDE(L[0].d)+' bis '+dDE(L[L.length-1].d)+'. Wer weniger Versuche braucht, holt den Tagespunkt.'):'';
   const tt=titleCount(),ac=p=>all.filter(e=>e[p]===1).length,deco=p=>'⭐'.repeat(tt[p])+'🥇'.repeat(ac(p));
   $('lines').innerHTML='<div'+tip('🦊 Fuchs: '+s.f+' Punkte · '+tt.f+' Titel · '+ac('f')+' Volltreffer')+'><b style="color:var(--f)">'+s.f+'</b><span>🦊'+deco('f')+'</span></div><div'+tip(s.t+' Unentschieden')+'><b style="color:var(--mute)">'+s.t+'</b><span>⚖</span></div><div'+tip('🦔 Igel: '+s.h+' Punkte · '+tt.h+' Titel · '+ac('h')+' Volltreffer')+'><b style="color:var(--h)">'+s.h+'</b><span>🦔'+deco('h')+'</span></div>';
-  $('pbar').innerHTML='<div style="flex:'+s.h+';background:var(--h)"'+tip('🦔 '+s.h+' Punkte')+'></div><div style="flex:'+s.t+';background:var(--tie)"'+tip(s.t+' Unentschieden')+'></div><div style="flex:'+s.f+';background:var(--f)"'+tip('🦊 '+s.f+' Punkte')+'></div>';
-  $('lbar').innerHTML='<div style="flex:'+s.lead.h+';background:var(--h)"></div><div style="flex:'+s.lead.t+';background:var(--tie)"></div><div style="flex:'+s.lead.f+';background:var(--f)"></div>';
-  $('llab').innerHTML='<span><i class="sw" style="background:var(--h)"></i>🦔 '+s.lead.h+' Tage</span><span><i class="sw" style="background:var(--tie)"></i>Gleichstand '+s.lead.t+'</span><span><i class="sw" style="background:var(--f)"></i>🦊 '+s.lead.f+' Tage</span>';
+  $('pbar').innerHTML='<div style="flex:'+s.f+';background:var(--f)"'+tip('🦊 '+s.f+' Punkte')+'></div><div style="flex:'+s.t+';background:var(--tie)"'+tip(s.t+' Unentschieden')+'></div><div style="flex:'+s.h+';background:var(--h)"'+tip('🦔 '+s.h+' Punkte')+'></div>';
+  $('lbar').innerHTML='<div style="flex:'+s.lead.f+';background:var(--f)"></div><div style="flex:'+s.lead.t+';background:var(--tie)"></div><div style="flex:'+s.lead.h+';background:var(--h)"></div>';
+  $('llab').innerHTML='<span><i class="sw" style="background:var(--f)"></i>🦊 '+s.lead.f+' Tage</span><span><i class="sw" style="background:var(--tie)"></i>Gleichstand '+s.lead.t+'</span><span><i class="sw" style="background:var(--h)"></i>🦔 '+s.lead.h+' Tage</span>';
   const ace=p=>s['d'+p][1],two=p=>s['d'+p][1]+s['d'+p][2];
   const K=[
     ['Ø Versuche',fx(s.ah),fx(s.af)],
@@ -458,7 +458,7 @@ function stand(){
     ['Volltreffer (1)',ace('h'),ace('f')],
     ['Siegquote',fx(s.h/s.n*100,1)+'%',fx(s.f/s.n*100,1)+'%'],
   ];
-  $('kpis').innerHTML=K.map(k=>'<div class="kpi"><span>'+k[0]+'</span><b class="duo"><span style="color:var(--h)">'+k[1]+'<i> 🦔</i></span><span style="color:var(--f)">'+k[2]+'<i> 🦊</i></span></b></div>').join('');
+  $('kpis').innerHTML=K.map(k=>'<div class="kpi"><span>'+k[0]+'</span><b class="duo"><span style="color:var(--f)">'+k[2]+'<i> 🦊</i></span><span style="color:var(--h)">'+k[1]+'<i> 🦔</i></span></b></div>').join('');
   drawMain();
 }
 
@@ -466,11 +466,11 @@ function drawMain(){
   const svg=$('main'),L=sel(),s=stats(L),W=svg.clientWidth||600,H=300,ml=34,mr=10,mt=10,mb=26;
   if(!L.length){svg.innerHTML='';return}
   let series,zero=false,yfmt=v=>v,title,note='';
-  if(mode==='lead'){series=[{k:'d',c:'var(--ink)',v:s.diff}];zero=true;title='Vorsprung im Zeitverlauf';note='Über der Null führt 🦔, darunter 🦊.'}
-  else if(mode==='pts'){series=[{k:'h',c:'var(--h)',v:s.ph},{k:'f',c:'var(--f)',v:s.pf}];title='Punkte im Zeitverlauf'}
-  else{const gi=new Map(all.map((e,i)=>[e.d,i])),roll=p=>L.map(e=>{const j=gi.get(e.d);if(j<29)return null;const a=all.slice(j-29,j+1);return a.reduce((x,y)=>x+y[p],0)/30});series=[{k:'h',c:'var(--h)',v:roll('h')},{k:'f',c:'var(--f)',v:roll('f')}];title='Formkurve';note='Ø Versuche der letzten 30 Tage, am Jahresanfang mit den Tagen aus dem Vorjahr. Die Kurve beginnt am 30. Tag der Aufzeichnung. Weiter unten ist besser.';yfmt=v=>fx(v,1)}
+  if(mode==='lead'){series=[{k:'d',c:'var(--ink)',v:s.diff}];zero=true;title='Vorsprung im Zeitverlauf';note='Über der Null führt 🦊, darunter 🦔.'}
+  else if(mode==='pts'){series=[{k:'f',c:'var(--f)',v:s.pf},{k:'h',c:'var(--h)',v:s.ph}];title='Punkte im Zeitverlauf'}
+  else{const gi=new Map(all.map((e,i)=>[e.d,i])),roll=p=>L.map(e=>{const j=gi.get(e.d);if(j<29)return null;const a=all.slice(j-29,j+1);return a.reduce((x,y)=>x+y[p],0)/30});series=[{k:'f',c:'var(--f)',v:roll('f')},{k:'h',c:'var(--h)',v:roll('h')}];title='Formkurve';note='Ø Versuche der letzten 30 Tage, am Jahresanfang mit den Tagen aus dem Vorjahr. Die Kurve beginnt am 30. Tag der Aufzeichnung. Weiter unten ist besser.';yfmt=v=>fx(v,1)}
   $('chartH').textContent=title;$('cnote').textContent=note;
-  $('cleg').innerHTML=mode==='lead'?'<span><i class="sw" style="background:var(--h)"></i>🦔 vorn</span><span><i class="sw" style="background:var(--f)"></i>🦊 vorn</span>':'<span><i class="sw" style="background:var(--h)"></i>🦔 Igel</span><span><i class="sw" style="background:var(--f)"></i>🦊 Fuchs</span>';
+  $('cleg').innerHTML=mode==='lead'?'<span><i class="sw" style="background:var(--f)"></i>🦊 vorn</span><span><i class="sw" style="background:var(--h)"></i>🦔 vorn</span>':'<span><i class="sw" style="background:var(--f)"></i>🦊 Fuchs</span><span><i class="sw" style="background:var(--h)"></i>🦔 Igel</span>';
   const vals=series.flatMap(x=>x.v).filter(v=>v!=null);let lo=Math.min(...vals),hi=Math.max(...vals);
   if(zero){lo=Math.min(lo,0);hi=Math.max(hi,0);const m=Math.max(Math.abs(lo),Math.abs(hi),3);lo=Math.min(lo,-3);hi=Math.max(hi,3)}
   if(mode==='form'){lo=Math.floor(lo*2)/2;hi=Math.ceil(hi*2)/2}
@@ -487,7 +487,7 @@ function drawMain(){
   if(zero){
     const v=series[0].v,z=Y(0),p=path(v)+'L'+X(n-1)+' '+z+'L'+X(0)+' '+z+'Z';
     out+='<defs><clipPath id="ca"><rect x="0" y="0" width="'+W+'" height="'+z+'"/></clipPath><clipPath id="cb"><rect x="0" y="'+z+'" width="'+W+'" height="'+H+'"/></clipPath></defs>';
-    out+='<path d="'+p+'" fill="var(--h)" opacity=".85" clip-path="url(#ca)"/><path d="'+p+'" fill="var(--f)" opacity=".85" clip-path="url(#cb)"/>';
+    out+='<path d="'+p+'" fill="var(--f)" opacity=".85" clip-path="url(#ca)"/><path d="'+p+'" fill="var(--h)" opacity=".85" clip-path="url(#cb)"/>';
     out+='<line x1="'+ml+'" x2="'+(W-mr)+'" y1="'+z+'" y2="'+z+'" stroke="var(--mute)" stroke-width="1"/>';
   }else for(const x of series)out+='<path d="'+path(x.v)+'" fill="none" stroke="'+x.c+'" stroke-width="2" stroke-linejoin="round"/>';
   out+='<line id="xh" y1="'+mt+'" y2="'+(H-mb)+'" stroke="var(--mute)" stroke-width="1" visibility="hidden"/><g id="xd"></g><rect id="hit" x="'+ml+'" y="0" width="'+(W-ml-mr)+'" height="'+H+'" fill="transparent"/>';
@@ -496,8 +496,8 @@ function drawMain(){
   const move=ev=>{const r=svg.getBoundingClientRect(),px=ev.clientX-r.left,i=Math.max(0,Math.min(n-1,Math.round((px-ml)/(W-ml-mr)*(n-1)))),e=L[i],x=X(i);
     xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.setAttribute('visibility','visible');
     xd.innerHTML=(zero?[{c:'var(--ink)',v:s.diff}]:series).filter(q=>q.v[i]!=null).map(q=>'<circle cx="'+x+'" cy="'+Y(q.v[i])+'" r="5" fill="'+q.c+'" stroke="var(--bg)" stroke-width="2"/>').join('');
-    let t='<b>'+dDE(e.d)+'</b><br>'+esc(e.w)+': 🦔 '+g7(e.h)+' · '+g7(e.f)+' 🦊<br>';
-    t+=mode==='form'?'Form 🦔 '+fx(series[0].v[i],2)+' · '+fx(series[1].v[i],2)+' 🦊':'Stand 🦔 '+s.ph[i]+' : '+s.pf[i]+' 🦊';
+    let t='<b>'+dDE(e.d)+'</b><br>'+esc(e.w)+': 🦊 '+g7(e.f)+' · '+g7(e.h)+' 🦔<br>';
+    t+=mode==='form'?'Form 🦊 '+fx(series[0].v[i],2)+' · '+fx(series[1].v[i],2)+' 🦔':'Stand 🦊 '+s.pf[i]+' : '+s.ph[i]+' 🦔';
     showTip(t,ev.clientX,ev.clientY)};
   hit.onpointermove=move;hit.onpointerdown=move;hit.onpointerleave=()=>{xh.setAttribute('visibility','hidden');xd.innerHTML='';hideTip()};
 }
@@ -505,23 +505,23 @@ function drawMain(){
 /* ---------- Versuche ---------- */
 function versuche(){
   const L=sel(),s=stats(L),mx=Math.max(...s.dh.slice(1),...s.df.slice(1));
-  let o='<div class="n" style="text-align:right;font-weight:800">🦔 Igel</div><div></div><div class="n" style="font-weight:800">Fuchs 🦊</div>';
+  let o='<div class="n" style="text-align:right;font-weight:800">🦊 Fuchs</div><div></div><div class="n" style="font-weight:800">Igel 🦔</div>';
   for(let k=1;k<=7;k++){
-    const a=s.dh[k],b=s.df[k];
-    o+='<div class="l"><span class="n">'+a+'<span class="pc"> · '+fx(a/s.n*100,0)+'%</span></span><div class="b" style="width:'+(a/mx*75)+'%;background:var(--h)"'+tip('🦔 '+a+'× in '+g7(k)+' · '+fx(a/s.n*100,0)+'%')+'></div></div><div class="k">'+g7(k)+'</div><div class="r"><div class="b" style="width:'+(b/mx*75)+'%;background:var(--f)"'+tip('🦊 '+b+'× in '+g7(k)+' · '+fx(b/s.n*100,0)+'%')+'></div><span class="n">'+b+'<span class="pc"> · '+fx(b/s.n*100,0)+'%</span></span></div>';
+    const a=s.df[k],b=s.dh[k];
+    o+='<div class="l"><span class="n">'+a+'<span class="pc"> · '+fx(a/s.n*100,0)+'%</span></span><div class="b" style="width:'+(a/mx*62)+'%;background:var(--f)"'+tip('🦊 '+a+'× in '+g7(k)+' · '+fx(a/s.n*100,0)+'%')+'></div></div><div class="k">'+g7(k)+'</div><div class="r"><div class="b" style="width:'+(b/mx*62)+'%;background:var(--h)"'+tip('🦔 '+b+'× in '+g7(k)+' · '+fx(b/s.n*100,0)+'%')+'></div><span class="n">'+b+'<span class="pc"> · '+fx(b/s.n*100,0)+'%</span></span></div>';
   }
   $('fly').innerHTML=o;
   const M=Array.from({length:8},()=>Array(8).fill(0));for(const e of L)M[e.h][e.f]++;
   const mm=Math.max(...M.flat());
-  let m='<div class="hd" style="font-size:12px">🦔/🦊</div>';for(let j=1;j<=7;j++)m+='<div class="hd">'+g7(j)+'</div>';
-  for(let i=1;i<=7;i++){m+='<div class="hd">'+g7(i)+'</div>';for(let j=1;j<=7;j++){const c=M[i][j],col=i<j?'var(--h)':i>j?'var(--f)':'var(--tie)',a=c?.15+.85*c/mm:0;
-    m+='<div style="background:color-mix(in srgb,'+col+' '+Math.round(a*100)+'%,transparent);'+(a>.55?'color:#fff;font-weight:800':'')+'"'+tip('🦔 '+g7(i)+' und 🦊 '+g7(j)+': '+c+' Tage')+'>'+(c||'')+'</div>'}}
+  let m='<div class="hd" style="font-size:12px">🦊/🦔</div>';for(let j=1;j<=7;j++)m+='<div class="hd">'+g7(j)+'</div>';
+  for(let i=1;i<=7;i++){m+='<div class="hd">'+g7(i)+'</div>';for(let j=1;j<=7;j++){const c=M[j][i],col=i<j?'var(--f)':i>j?'var(--h)':'var(--tie)',a=c?.15+.85*c/mm:0;
+    m+='<div style="background:color-mix(in srgb,'+col+' '+Math.round(a*100)+'%,transparent);'+(a>.55?'color:#fff;font-weight:800':'')+'"'+tip('🦊 '+g7(i)+' und 🦔 '+g7(j)+': '+c+' Tage')+'>'+(c||'')+'</div>'}}
   $('mx').innerHTML=m;
   // weekdays
   const avg=(a,p)=>a.reduce((x,y)=>x+y[p],0)/a.length;
   const rows=WD.map((w,i)=>{const a=L.filter(e=>e.wd===i);return{w,a,h:avg(a,'h'),f:avg(a,'f'),ph:a.filter(e=>e.win==='h').length,pf:a.filter(e=>e.win==='f').length}});
   const lo=Math.min(...rows.flatMap(r=>[r.h,r.f]))-.2,hi=Math.max(...rows.flatMap(r=>[r.h,r.f]))+.2,P=v=>(v-lo)/(hi-lo)*100,ga=(s.ah+s.af)/2;
-  $('wd').innerHTML=rows.map(r=>'<b>'+r.w+'</b><div class="track"><span class="avg" style="left:'+P(ga)+'%"></span><i style="left:'+P(r.h)+'%;background:var(--h)"'+tip('🦔 Ø '+fx(r.h)+', '+r.ph+' Punkte')+'></i><i style="left:'+P(r.f)+'%;background:var(--f)"'+tip('🦊 Ø '+fx(r.f)+', '+r.pf+' Punkte')+'></i></div><span class="n" style="text-align:right">'+r.ph+'–'+r.pf+'</span>').join('')+'<span></span><span class="note">'+fx(lo,1)+' … '+fx(hi,1)+' Versuche</span><span class="note" style="text-align:right">Punkte</span>';
+  $('wd').innerHTML=rows.map(r=>'<b>'+r.w+'</b><div class="track"><span class="avg" style="left:'+P(ga)+'%"></span><i style="left:'+P(r.h)+'%;background:var(--h)"'+tip('🦔 Ø '+fx(r.h)+', '+r.ph+' Punkte')+'></i><i style="left:'+P(r.f)+'%;background:var(--f)"'+tip('🦊 Ø '+fx(r.f)+', '+r.pf+' Punkte')+'></i></div><span class="n" style="text-align:right">'+r.pf+'–'+r.ph+'</span>').join('')+'<span></span><span class="note">'+fx(lo,1)+' … '+fx(hi,1)+' Versuche</span><span class="note" style="text-align:right">🦊–🦔</span>';
 }
 
 /* ---------- Kalender ---------- */
@@ -553,13 +553,13 @@ function monate(){
   $('monSub').textContent=isAll?'Jeder Kalendermonat über alle Jahre zusammengefasst. Antippen für alle Tage darin.':'Punkte und Schnitt pro Monat. Einen Monat antippen für alle Tage darin.';
   const rows=[];
   for(let m=1;m<=12;m++){const a=L.filter(e=>e.m===m);if(!a.length)continue;const s=stats(a);rows.push({m,s})}
-  $('mon').innerHTML='<thead><tr><th>Monat</th><th>Punkte</th><th class="n">🦔</th><th class="n">⚖</th><th class="n">🦊</th><th class="n">Ø 🦔</th><th class="n">Ø 🦊</th><th>Sieger</th></tr></thead><tbody>'+rows.map(r=>{const s=r.s,w=s.h>s.f?'🦔':s.f>s.h?'🦊':'🤝';
-    return '<tr class="click'+(selMonth===r.m?' sel':'')+'" data-m="'+r.m+'" tabindex="0"><td><b>'+MON[r.m-1]+'</b></td><td style="width:30%"><div class="bar" style="height:12px"><div style="flex:'+s.h+';background:var(--h)"></div><div style="flex:'+s.t+';background:var(--tie)"></div><div style="flex:'+s.f+';background:var(--f)"></div></div></td><td class="n">'+s.h+'</td><td class="n">'+s.t+'</td><td class="n">'+s.f+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+fx(s.af)+'</td><td style="font-size:20px">'+w+'</td><td class="mob"><div class="row" style="margin:0"><b>'+MON[r.m-1]+'</b><span style="font-size:20px">'+w+'</span></div><div>🦔 '+s.h+' · ⚖ '+s.t+' · 🦊 '+s.f+'<span class="note"> · Ø '+fx(s.ah)+' / '+fx(s.af)+'</span></div></td></tr>'}).join('')+'</tbody>';
+  $('mon').innerHTML='<thead><tr><th>Monat</th><th>Punkte</th><th class="n">🦊</th><th class="n">⚖</th><th class="n">🦔</th><th class="n">Ø 🦊</th><th class="n">Ø 🦔</th><th>Sieger</th></tr></thead><tbody>'+rows.map(r=>{const s=r.s,w=s.h>s.f?'🦔':s.f>s.h?'🦊':'🤝';
+    return '<tr class="click'+(selMonth===r.m?' sel':'')+'" data-m="'+r.m+'" tabindex="0"><td><b>'+MON[r.m-1]+'</b></td><td style="width:30%"><div class="bar" style="height:12px"><div style="flex:'+s.f+';background:var(--f)"></div><div style="flex:'+s.t+';background:var(--tie)"></div><div style="flex:'+s.h+';background:var(--h)"></div></div></td><td class="n">'+s.f+'</td><td class="n">'+s.t+'</td><td class="n">'+s.h+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+fx(s.ah)+'</td><td style="font-size:20px">'+w+'</td><td class="mob"><div class="row" style="margin:0"><b>'+MON[r.m-1]+'</b><span style="font-size:20px">'+w+'</span></div><div>🦊 '+s.f+' · ⚖ '+s.t+' · 🦔 '+s.h+'<span class="note"> · Ø '+fx(s.af)+' / '+fx(s.ah)+'</span></div></td></tr>'}).join('')+'</tbody>';
   const det=$('mdet');
   if(selMonth&&rows.some(r=>r.m===selMonth)){
     const a=L.filter(e=>e.m===selMonth),s=stats(a);
     det.hidden=false;
-    det.innerHTML='<div class="row"><h3 style="margin:0">'+MON[selMonth-1]+(isAll?' in allen Jahren':' '+scope)+'</h3><button class="btn ghost small" id="mclose">Schließen</button></div><p class="note">🦔 '+s.h+' : '+s.f+' 🦊, '+s.t+' unentschieden · Ø 🦔 '+fx(s.ah)+' · Ø 🦊 '+fx(s.af)+' · ✗ 🦔 '+s.xh+' · ✗ 🦊 '+s.xf+'</p><div class="words">'+a.map(e=>wordRow(e)).join('')+'</div>';
+    det.innerHTML='<div class="row"><h3 style="margin:0">'+MON[selMonth-1]+(isAll?' in allen Jahren':' '+scope)+'</h3><button class="btn ghost small" id="mclose">Schließen</button></div><p class="note">🦊 '+s.f+' : '+s.h+' 🦔, '+s.t+' unentschieden · Ø 🦊 '+fx(s.af)+' · Ø 🦔 '+fx(s.ah)+' · ✗ 🦊 '+s.xf+' · ✗ 🦔 '+s.xh+'</p><div class="words">'+a.map(e=>wordRow(e)).join('')+'</div>';
   }else det.hidden=true;
   // records over all (year,month)
   $('mrecH').textContent=isAll?'Monatsrekorde aller Zeiten':'Monatsrekorde '+scope;
@@ -567,10 +567,10 @@ function monate(){
   const ms=[...g.entries()].map(([k,a])=>{const[y,m]=k.split('-');return{lab:MON[m-1]+' '+y,s:stats(a),n:a.length}}).filter(x=>x.n>=15);
   const best=(f,p)=>ms.reduce((b,x)=>!b||f(x)>f(b)?x:b,null);
   const R=[
-    ['Bester Monat 🦔',best(x=>x.s.h-x.s.f),x=>'+'+(x.s.h-x.s.f)+' ('+x.s.h+':'+x.s.f+')'],
     ['Bester Monat 🦊',best(x=>x.s.f-x.s.h),x=>'+'+(x.s.f-x.s.h)+' ('+x.s.f+':'+x.s.h+')'],
-    ['Bester Schnitt 🦔',best(x=>-x.s.ah),x=>'Ø '+fx(x.s.ah)],
+    ['Bester Monat 🦔',best(x=>x.s.h-x.s.f),x=>'+'+(x.s.h-x.s.f)+' ('+x.s.h+':'+x.s.f+')'],
     ['Bester Schnitt 🦊',best(x=>-x.s.af),x=>'Ø '+fx(x.s.af)],
+    ['Bester Schnitt 🦔',best(x=>-x.s.ah),x=>'Ø '+fx(x.s.ah)],
     ['Meiste Unentschieden',best(x=>x.s.t),x=>x.s.t+' Tage'],
   ];
   $('mrec').innerHTML=R.filter(r=>r[1]).map(r=>'<div class="kpi"><span>'+r[0]+'</span><b style="font-size:24px">'+r[1].lab+'</b><span>'+r[2](r[1])+'</span></div>').join('');
@@ -583,7 +583,7 @@ function serien(){
   const span=x=>x.bs?(x.bs===x.be?dDE(x.bs):dDE(x.bs)+' bis '+dDE(x.be)):'';
   $('str').innerHTML=Object.keys(lab).map(k=>{
     const mx=Math.max(r.h[k].best,r.f[k].best,1);
-    return '<div class="card"><h3>'+lab[k]+'</h3>'+['h','f'].map(p=>'<div style="margin-bottom:12px"><div class="row" style="margin:0"><b>'+E[p]+' längste: '+r[p][k].best+' Tage</b><span class="note">aktuell '+r[p][k].cur+'</span></div><div class="bar" style="height:10px;background:var(--bg)"><div style="width:'+(r[p][k].best/mx*100)+'%;background:var(--'+p+')"></div></div><div class="note">'+span(r[p][k])+'</div></div>').join('')+'</div>'}).join('');
+    return '<div class="card"><h3>'+lab[k]+'</h3>'+['f','h'].map(p=>'<div style="margin-bottom:12px"><div class="row" style="margin:0"><b>'+E[p]+' längste: '+r[p][k].best+' Tage</b><span class="note">aktuell '+r[p][k].cur+'</span></div><div class="bar" style="height:10px;background:var(--bg)"><div style="width:'+(r[p][k].best/mx*100)+'%;background:var(--'+p+')"></div></div><div class="note">'+span(r[p][k])+'</div></div>').join('')+'</div>'}).join('');
 }
 
 /* ---------- Wörter ---------- */
@@ -597,7 +597,7 @@ function woerter(){
   $('hard').innerHTML=by((a,b)=>tot(b)-tot(a)||a.d.localeCompare(b.d)).slice(0,10).map(e=>wordRow(e)).join('');
   $('easy').innerHTML=by((a,b)=>tot(a)-tot(b)||b.d.localeCompare(a.d)).slice(0,10).map(e=>wordRow(e)).join('');
   const ace=L.filter(e=>e.h===1||e.f===1);
-  $('ace').innerHTML=ace.length?'<p class="note" style="margin-top:-6px">🦔 '+s.dh[1]+'× · 🦊 '+s.df[1]+'×</p>'+ace.slice().reverse().slice(0,15).map(e=>wordRow(e,' · '+(e.h===1&&e.f===1?'beide':e.h===1?'🦔':'🦊'))).join(''):'<p class="note">Keine.</p>';
+  $('ace').innerHTML=ace.length?'<p class="note" style="margin-top:-6px">🦊 '+s.df[1]+'× · 🦔 '+s.dh[1]+'×</p>'+ace.slice().reverse().slice(0,15).map(e=>wordRow(e,' · '+(e.h===1&&e.f===1?'beide':e.h===1?'🦔':'🦊'))).join(''):'<p class="note">Keine.</p>';
   const f2=L.filter(e=>e.h>=7&&e.f>=7);
   $('fail2').innerHTML=f2.length?f2.map(e=>wordRow(e)).join(''):'<p class="note">Kein einziges Mal.</p>';
   $('gap').innerHTML=by((a,b)=>Math.abs(b.h-b.f)-Math.abs(a.h-a.f)||b.d.localeCompare(a.d)).slice(0,8).map(e=>wordRow(e)).join('');
@@ -605,7 +605,7 @@ function woerter(){
   const ra=rep.length?stats(rep):null,fa=stats(L.filter(e=>!e.prev.length));
   const counts=new Map();for(const e of all)counts.set(e.w,(counts.get(e.w)||0)+1);
   const multi=[...counts].filter(([w,c])=>c>1).sort((a,b)=>b[1]-a[1]);
-  $('rep').innerHTML=(ra?'<p style="margin-top:0">Bei Wiederholungen: Ø 🦔 <b>'+fx(ra.ah)+'</b> · Ø 🦊 <b>'+fx(ra.af)+'</b><br><span class="note">bei neuen Wörtern: Ø 🦔 '+fx(fa.ah)+' · Ø 🦊 '+fx(fa.af)+'</span></p>':'<p class="note">Im Zeitraum keine Wiederholung.</p>')+
+  $('rep').innerHTML=(ra?'<p style="margin-top:0">Bei Wiederholungen: Ø 🦊 <b>'+fx(ra.af)+'</b> · Ø 🦔 <b>'+fx(ra.ah)+'</b><br><span class="note">bei neuen Wörtern: Ø 🦊 '+fx(fa.af)+' · Ø 🦔 '+fx(fa.ah)+'</span></p>':'<p class="note">Im Zeitraum keine Wiederholung.</p>')+
     '<p class="note">Am häufigsten über alle Jahre:</p><div class="words">'+multi.slice(0,8).map(([w,c])=>'<div class="w">'+tiles(w)+'<span class="meta">'+c+'×: '+all.filter(e=>e.w===w).map(e=>e.d.slice(0,4)).join(', ')+'</span></div>').join('')+'</div>';
   // features
   const vow=w=>[...w].filter(c=>'AEIOU'.includes(c)).length;
@@ -647,15 +647,15 @@ function buchstaben(){
 /* ---------- All-Time ---------- */
 function alltime(){
   const ys=years(),done=y=>all.some(e=>e.d===y+'-12-31');
-  let o='<thead><tr><th>Jahr</th><th>Titel</th><th class="n">🦔 Pkt</th><th class="n">⚖</th><th class="n">🦊 Pkt</th><th class="n">Ø 🦔</th><th class="n">Ø 🦊</th><th class="n">✗ 🦔</th><th class="n">✗ 🦊</th></tr></thead><tbody>';
+  let o='<thead><tr><th>Jahr</th><th>Titel</th><th class="n">🦊 Pkt</th><th class="n">⚖</th><th class="n">🦔 Pkt</th><th class="n">Ø 🦊</th><th class="n">Ø 🦔</th><th class="n">✗ 🦊</th><th class="n">✗ 🦔</th></tr></thead><tbody>';
   for(const y of [2022,2023])o+='<tr><td><b>'+y+'</b></td><td style="font-size:20px">'+E[OLD[y]]+'</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>';
-  for(const y of ys){const s=stats(all.filter(e=>e.y===y)),w=s.h>s.f?'🦔':s.f>s.h?'🦊':'🤝';o+='<tr><td><b>'+y+'</b></td><td style="font-size:20px">'+w+(done(y)?'':' <span class="note">läuft</span>')+'</td><td class="n">'+s.h+'</td><td class="n">'+s.t+'</td><td class="n">'+s.f+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+s.xh+'</td><td class="n">'+s.xf+'</td></tr>'}
+  for(const y of ys){const s=stats(all.filter(e=>e.y===y)),w=s.h>s.f?'🦔':s.f>s.h?'🦊':'🤝';o+='<tr><td><b>'+y+'</b></td><td style="font-size:20px">'+w+(done(y)?'':' <span class="note">läuft</span>')+'</td><td class="n">'+s.f+'</td><td class="n">'+s.t+'</td><td class="n">'+s.h+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+s.xf+'</td><td class="n">'+s.xh+'</td></tr>'}
   const s=stats(all);
-  o+='<tr style="font-weight:800"><td>Gesamt</td><td></td><td class="n">'+s.h+'</td><td class="n">'+s.t+'</td><td class="n">'+s.f+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+s.xh+'</td><td class="n">'+s.xf+'</td></tr></tbody>';
+  o+='<tr style="font-weight:800"><td>Gesamt</td><td></td><td class="n">'+s.f+'</td><td class="n">'+s.t+'</td><td class="n">'+s.h+'</td><td class="n">'+fx(s.af)+'</td><td class="n">'+fx(s.ah)+'</td><td class="n">'+s.xf+'</td><td class="n">'+s.xh+'</td></tr></tbody>';
   $('years').innerHTML=o;
   const r=streaks(all);
   const K=[['Tagespunkte gesamt',s.h,s.f],['Längste Siegesserie',r.h.win.best,r.f.win.best],['Längste Serie ohne ✗',r.h.nox.best,r.f.nox.best],['Volltreffer gesamt',s.dh[1],s.df[1]]];
-  $('atk').innerHTML=K.map(k=>'<div class="kpi"><span>'+k[0]+'</span><b class="duo"><span style="color:var(--h)">'+k[1]+'<i> 🦔</i></span><span style="color:var(--f)">'+k[2]+'<i> 🦊</i></span></b></div>').join('');
+  $('atk').innerHTML=K.map(k=>'<div class="kpi"><span>'+k[0]+'</span><b class="duo"><span style="color:var(--f)">'+k[2]+'<i> 🦊</i></span><span style="color:var(--h)">'+k[1]+'<i> 🦔</i></span></b></div>').join('');
 }
 
 /* ---------- Eintragen ---------- */
