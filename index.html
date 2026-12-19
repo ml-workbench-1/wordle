@@ -148,6 +148,8 @@ table.rec{max-width:640px;font-size:16px}
 .ystand .yl{font:700 15px Nunito,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
 .ystand b{font-weight:700;font-size:40px}
 .ystand .tie{font-size:22px;color:var(--mute)}
+.ystand .dc{font-size:24px;letter-spacing:-1px}
+@media(max-width:600px){.ystand .dc{font-size:17px}}
 @media(max-width:600px){.ystand{font-size:24px;column-gap:10px}.ystand b{font-size:32px}.ystand .tie{font-size:19px}.ystand .yl{flex-basis:100%}}
 .hpen{display:none}
 @media(max-width:700px){.hpen:not([hidden]){display:grid;place-items:center;position:absolute;right:18px;top:0;width:48px;height:48px;border-radius:12px;background:var(--g);font-size:22px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.15)}#navin{display:none}.hpen[aria-current]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--g)}.brand{padding-right:60px}}
@@ -432,7 +434,7 @@ function header(){
   const cur=stats(all.filter(e=>e.y===cy));
   const done=y=>all.some(e=>e.d===y+'-12-31');
   hof();
-  {const L=all.filter(e=>e.y===cy);if(L.length){$('ystand').hidden=false;const h='<span class="yl">Stand '+cy+'</span><span>🦊 <b style="color:var(--f)">'+cur.f+'</b></span><span>:</span><span><b style="color:var(--h)">'+cur.h+'</b> 🦔</span><span class="tie">⚖ '+cur.t+'</span>';if($('ystand').innerHTML!==h)$('ystand').innerHTML=h}}
+  {const L=all.filter(e=>e.y===cy);if(L.length){$('ystand').hidden=false;const h='<span class="yl">Stand '+cy+'</span><span><span class="dc">'+deco('f',1)+'</span> <b style="color:var(--f)">'+cur.f+'</b></span><span>:</span><span><b style="color:var(--h)">'+cur.h+'</b> <span class="dc">'+deco('h')+'</span></span><span class="tie">⚖ '+cur.t+'</span>';if($('ystand').innerHTML!==h)$('ystand').innerHTML=h}}
     if(last){$('today').hidden=false;const h='Aktualisiert bis '+dDE(last.d);
       if(h!==todayHtml){todayHtml=h;$('today').textContent=h}}
   if(scope===null||(scope!=='all'&&!yrs.includes(scope)))scope=cy;
