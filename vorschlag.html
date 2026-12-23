@@ -159,7 +159,8 @@ table.rec{max-width:640px;font-size:16px}
 .hofh::after{content:"";width:9px;height:9px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg);margin:-4px 0 0 6px;transition:transform .15s}
 .hofd[open] .hofh::after{transform:rotate(-135deg);margin-top:4px}
 .hofd[open] .hof{margin:6px 0 4px}
-.hof{display:grid;gap:14px 24px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.hof{display:grid;gap:14px 24px;grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1100px){.hof{gap:12px 16px}}
 @media(max-width:820px){.hof{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}}
 @media(max-width:600px){.hof b{font-size:19px}}
 .hof div{line-height:1.3}
@@ -428,6 +429,9 @@ function hof(){
   }
   let my=null;for(const y of fin){const s=stats(all.filter(e=>e.y===y));for(const p of['h','f']){const v=s[p];if(!my||v>my.v)my={p,v,y}}}
   if(my)items.push(['Meiste Jahrespunkte',E[my.p]+' '+my.v,String(my.y)]);
+  const yrec=(lab,get,low)=>{const c=[];for(const y of fin){const s=stats(all.filter(e=>e.y===y));for(const p of['f','h'])c.push({p,y,v:get(s,p)})}if(!c.length)return;const b=low?Math.min(...c.map(x=>x.v)):Math.max(...c.map(x=>x.v)),w=c.filter(x=>x.v===b),ps=['f','h'].filter(p=>w.some(x=>x.p===p));items.push([lab,ps.map(p=>E[p]).join('')+' '+b,w.map(x=>E[x.p]+' '+x.y).join(' · ')])};
+  yrec('Meiste Zweien',(s,p)=>p==='h'?s.dh[2]:s.df[2]);
+  yrec('Wenigste ✗',(s,p)=>p==='h'?s.xh:s.xf,true);
   $('hof').innerHTML=items.map(([l,v,d])=>'<div'+tip(d.replace(/<br>/g,' · '))+'><small>'+l+'</small><b>'+v+'</b></div>').join('');
 }
 /* ---------- header ---------- */
